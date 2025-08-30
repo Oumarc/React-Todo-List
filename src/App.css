@@ -1,0 +1,69 @@
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.App {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  overflow-y: auto;
+}
+.filter-buttons .boutt {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+}
+h1 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.search-form input {
+  font-size: 1rem;
+  margin: 0 20px;
+  padding: 8px 70px;
+}
+
+.search-bar {
+  border: 2px solid #ddd;
+  padding: 10px;
+  border-radius: 5px;
+  width: 70%;
+  margin-right: 10px;
+}
+
+.search-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #0056b3;
+}
